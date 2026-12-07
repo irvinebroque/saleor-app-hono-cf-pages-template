@@ -4,6 +4,8 @@
     "target": "ESNext",
     "module": "ESNext",
     "moduleResolution": "Bundler",
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
     "strict": true,
     "skipLibCheck": true,
     "lib": [
@@ -24,6 +26,8 @@
   },
   "include": [
     "src",
-    "generated"
+    "generated",
+    "cloudflare.config.ts",
+    ".cloudflare/types"
   ]
 }
